@@ -1,0 +1,24 @@
+{
+    "geode": "6.2.0",
+    "gd": {
+        "android": "2.2091"
+    },
+    "id": "fish.utils",
+    "name": "Fish Utils",
+    "version": "v1.0.0",
+    "developer": "FishUtilsDev",
+    "description": "Herramienta modular de creacion asistida, estilos y utilidades para Geometry Dash 2.2091.",
+    "dependencies": {
+        "geode.node-ids": ">=v1.18.0"
+    },
+    "resources": {
+        "files": [
+            "resources/fish.utils/logo.png"
+        ]
+    },
+    "tags": [
+        "editor",
+        "interface",
+        "utility"
+    ]
+}
